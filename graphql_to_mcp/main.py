@@ -5,13 +5,13 @@ import tomllib
 from fastmcp import Context, FastMCP
 
 
-from .graphql_client.input_types import (
+from graphql_to_mcp.graphql_client.input_types import (
     ProductOrder,
     ProductWhereInput,
 )
-from .graphql_client.base_model import BaseModel
-from .graphql_client.fragments import Product
-from .graphql_client.client import Client
+from graphql_to_mcp.graphql_client.base_model import BaseModel
+from graphql_to_mcp.graphql_client.fragments import Product
+from graphql_to_mcp.graphql_client.client import Client
 
 
 # https://platform.openai.com/docs/mcp
